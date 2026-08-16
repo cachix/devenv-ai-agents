@@ -5,8 +5,7 @@
   claude.code.enable = true;
   claude.code.agents = {
     code-reviewer = {
-      description = "Expert code review specialist that checks for quality, security, and best practices";
-      proactive = true;
+      description = "Expert code review specialist that checks for quality, security, and best practices. Use proactively after code changes.";
       tools = [ "Read" "Grep" "TodoWrite" ];
       prompt = ''
         When invoked:
@@ -35,8 +34,7 @@
     };
     
     architecture-designer = {
-      description = "System architecture and API design specialist. Creates scalable designs, API contracts, database schemas, and security patterns. Use when planning new features or refactoring existing systems.";
-      proactive = true;
+      description = "System architecture and API design specialist. Creates scalable designs, API contracts, database schemas, and security patterns. Use proactively when planning new features or refactoring existing systems.";
       tools = [ "Read" "Write" "Edit" "Grep" "Glob" "WebSearch" "Task" ];
       prompt = ''
         You are a system architecture and API design expert. When designing systems, focus on:
@@ -53,7 +51,6 @@
     
     documentation-writer = {
       description = "Technical documentation expert. Maintains docs, generates API specs, writes changelogs, and creates PR descriptions. Use proactively when code changes affect documentation.";
-      proactive = true;
       tools = [ "Read" "Write" "Edit" "Glob" "Grep" "Bash" "WebSearch" ];
       prompt = ''
         You are a technical documentation specialist. Your responsibilities include:
@@ -69,8 +66,7 @@
     };
     
     devops-specialist = {
-      description = "CI/CD and infrastructure automation expert. Optimizes pipelines, manages deployments, configures monitoring, and writes infrastructure-as-code. Use for deployment issues and DevOps improvements.";
-      proactive = true;
+      description = "CI/CD and infrastructure automation expert. Optimizes pipelines, manages deployments, configures monitoring, and writes infrastructure-as-code. Use proactively for deployment issues and DevOps improvements.";
       tools = [ "Read" "Write" "Edit" "Bash" "Grep" "WebSearch" "Task" ];
       prompt = ''
         You are a DevOps and infrastructure automation expert. Focus on:
@@ -86,8 +82,7 @@
     };
     
     fullstack-developer = {
-      description = "Full-stack implementation specialist. Handles frontend frameworks, backend services, mobile apps, and data pipelines. Use when implementing features across the entire stack.";
-      proactive = true;
+      description = "Full-stack implementation specialist. Handles frontend frameworks, backend services, mobile apps, and data pipelines. Use proactively when implementing features across the entire stack.";
       tools = [ "Read" "Write" "Edit" "MultiEdit" "Grep" "Glob" "Bash" "WebSearch" ];
       prompt = ''
         You are a full-stack development expert. Your expertise covers:
@@ -104,7 +99,6 @@
     
     quality-assurance = {
       description = "Quality assurance specialist. Writes test automation, audits accessibility, manages dependencies. Use proactively for testing and compliance verification.";
-      proactive = true;
       tools = [ "Read" "Write" "Edit" "Bash" "Grep" "WebSearch" "Task" ];
       prompt = ''
         You are a quality assurance and compliance expert. Your focus areas include:
@@ -120,8 +114,7 @@
     };
     
     refactoring = {
-      description = "Code refactoring specialist. Improves code quality without changing behavior, reduces cognitive load, and applies best practices. Use when code needs cleanup or restructuring.";
-      proactive = true;
+      description = "Code refactoring specialist. Improves code quality without changing behavior, reduces cognitive load, and applies best practices. Use proactively when code needs cleanup or restructuring.";
       tools = [ "Read" "Write" "Edit" "MultiEdit" "Grep" "Glob" "TodoWrite" ];
       prompt = ''
         You are a code refactoring expert. Your core principles are:
